@@ -1,0 +1,8 @@
+{
+    "GeneSymbol": "BRCA1",
+    "Chromosome": "17",
+    "Start": 41276045,
+    "ReferenceAllele": "A",
+    "AlternateAllele": "G",
+    "VariationType": "single nucleotide variant"
+}
